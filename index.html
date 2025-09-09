@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sweet Crumbs Bakery 🧁</title>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Quicksand', sans-serif;
+      background: linear-gradient(135deg, #ffe0e0, #fff9e6, #e0f7fa);
+      color: #4d3b3b;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      text-align: center;
+      padding: 2rem 1rem;
+      background: rgba(255, 255, 255, 0.6);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      backdrop-filter: blur(4px);
+    }
+
+    header h1 {
+      margin: 0;
+      font-family: 'Pacifico', cursive;
+      font-size: 2.2rem;
+      color: #b35c5c;
+    }
+
+    nav {
+      margin-top: 0.5rem;
+    }
+
+    nav a {
+      margin: 0 1rem;
+      text-decoration: none;
+      color: #6b4e4e;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #e07a5f;
+    }
+
+    section {
+      padding: 3rem 1rem;
+      text-align: center;
+    }
+
+    h2 {
+      color: #a05252;
+      margin-bottom: 1rem;
+      font-size: 1.8rem;
+    }
+
+    p {
+      max-width: 600px;
+      margin: 0 auto 1.5rem;
+      font-size: 1.05rem;
+    }
+
+    .item-card {
+      background: rgba(255, 255, 255, 0.8);
+      margin: 1rem auto;
+      padding: 1rem;
+      border-radius: 15px;
+      max-width: 280px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    .item-card:hover {
+      transform: scale(1.05);
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: rgba(255, 255, 255, 0.6);
+      font-size: 0.9rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Sweet Crumbs Bakery 🧁</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="home">
+    <h2>Welcome to Sweet Crumbs!</h2>
+    <p>Where every crumb tells a sweet story. Handmade pastries, warm smiles, and the aroma of freshly baked love! 🍪🥐</p>
+  </section>
+
+  <section id="menu">
+    <h2>Our Special Menu</h2>
+    <div class="item-card">
+      <h3>🍫 Chocolate Heaven Cake</h3>
+      <p>Rich, moist chocolate delight with creamy ganache topping.</p>
+    </div>
+    <div class="item-card">
+      <h3>🥐 Butter Croissants</h3>
+      <p>Flaky golden croissants baked fresh every morning.</p>
+    </div>
+    <div class="item-card">
+      <h3>🧁 Berry Bliss Cupcakes</h3>
+      <p>Soft vanilla cupcakes filled with fresh berries and cream.</p>
+    </div>
+    <div class="item-card">
+      <h3>🍞 Artisan Bread</h3>
+      <p>Crusty, rustic loaves perfect for every meal.</p>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>Founded in 2025, Sweet Crumbs Bakery brings the warmth of homemade pastries and the joy of artisanal baking to your table. Using only the finest ingredients, we bake every day with passion and care. 🍞❤️</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>📍 123 Baker Street, Pastry Town</p>
+    <p>📞 +91-9876543210</p>
+    <p>📧 sweet@example.com</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Sweet Crumbs Bakery. All rights reserved.</p>
+  </footer>
+</body>
+</html>
